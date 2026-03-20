@@ -1,0 +1,128 @@
+[
+  {
+    "username": "bezaspera",
+    "title": "Без aspera — Арина Хромова",
+    "description": "Карьерный эксперт, поиск работы, карьерное развитие, релокация",
+    "category": "Карьера"
+  },
+  {
+    "username": "careerlaboratory",
+    "title": "Лаборатория Карьеры — Алёна Владимирская",
+    "description": "Советы карьерных консультантов, ответы на вопросы, эфиры",
+    "category": "Карьера"
+  },
+  {
+    "username": "guzenuk",
+    "title": "Филипп Гузенюк — Счастье в деятельности",
+    "description": "Коучинг, стратегические сессии, счастье на работе",
+    "category": "Коучинг"
+  },
+  {
+    "username": "upstep",
+    "title": "Ирина Кузьменкова — практичная карьера",
+    "description": "Как расти и развиваться в профессии без лишних трат",
+    "category": "Карьера"
+  },
+  {
+    "username": "zhit_interesno",
+    "title": "Жить Интересно!",
+    "description": "Тайм-менеджмент, проекты, саморазвитие, продуктивность",
+    "category": "Саморазвитие"
+  },
+  {
+    "username": "chillosophy",
+    "title": "Ирина Хакамада",
+    "description": "Мотивация, философия жизни, личностный рост",
+    "category": "Мотивация"
+  },
+  {
+    "username": "muzhitskaya",
+    "title": "Татьяна Мужицкая",
+    "description": "Психология, коучинг, юмор, работа с собой",
+    "category": "Коучинг"
+  },
+  {
+    "username": "GiberClub",
+    "title": "Гиберклаб",
+    "description": "Психотерапия, схема-коучинг, самоисследование",
+    "category": "Психология"
+  },
+  {
+    "username": "mentalpie",
+    "title": "Ментальный пирог",
+    "description": "Психическое здоровье, БАР, тревога, терапия",
+    "category": "Психология"
+  },
+  {
+    "username": "psy_with_yakovleva",
+    "title": "Психология с Александрой Яковлевой",
+    "description": "Психология, фразы дня, работа с собой",
+    "category": "Психология"
+  },
+  {
+    "username": "psychodemia",
+    "title": "Психодемия",
+    "description": "Коучинг, мышление, решения, личностный рост",
+    "category": "Коучинг"
+  },
+  {
+    "username": "yasno_live",
+    "title": "Ок, ясно",
+    "description": "Психология, одиночество, терапия, ментальное здоровье",
+    "category": "Психология"
+  },
+  {
+    "username": "nadopogovorite",
+    "title": "#надопоговорить",
+    "description": "Близость, дружба, терапевтические группы, отношения",
+    "category": "Психология"
+  },
+  {
+    "username": "prowellbeing",
+    "title": "Pro Wellbeing",
+    "description": "Велбиинг, баланс, выгорание, благополучие на работе",
+    "category": "Выгорание"
+  },
+  {
+    "username": "pure_cognitions",
+    "title": "Чистые Когниции",
+    "description": "Женская психотерапия, когнитивная терапия, марафоны",
+    "category": "Психология"
+  },
+  {
+    "username": "psy_narrativ",
+    "title": "Психологиня",
+    "description": "Нарративная психология, эмоции, терапия",
+    "category": "Психология"
+  },
+  {
+    "username": "julia_tertyshnaya",
+    "title": "Юлия Тертышная",
+    "description": "Негативный уклон, когнитивные ловушки, работа с мышлением",
+    "category": "Психология"
+  },
+  {
+    "username": "govorit_recruiter",
+    "title": "Говорит рекрутер",
+    "description": "Карьера, процесс поиска работы, AI в HR",
+    "category": "Карьера"
+  },
+  {
+    "username": "mspiridonov",
+    "title": "Максим Спиридонов",
+    "description": "Бизнес, предпринимательство, карьера, тренды",
+    "category": "Бизнес"
+  },
+  {
+    "username": "soft_skillz",
+    "title": "Soft Skills",
+    "description": "Мягкие навыки, выгорание, увольнение, коммуникация",
+    "category": "Карьера"
+  },
+  {
+    "username": "psiholog_yuliya",
+    "title": "Психолог Юлия",
+    "description": "Саботаж, изменения, терапия, привычки",
+    "category": "Коучинг"
+  }
+]
